@@ -1,4 +1,4 @@
-I am a first year Masters in **Economics** student at [Peking University HSBC Business School](https://english.phbs.pku.edu.cn/). I have done my Bachelor of Science in Statistics and Bachelor of Arts in Economics and Sociology from Tribhuvan University, Nepal. 
+I am a first year Masters in Economics student at [Peking University HSBC Business School](https://english.phbs.pku.edu.cn/). I have done my Bachelor of Science in Statistics and Bachelor of Arts in Economics and Sociology from Tribhuvan University, Nepal. 
 
 As an aspiring PhD student, my research interest lies in microeconomic theory (collective choice) and monetary economics. My previous work focused on health economics and the causal impact of universal health care coverage on out of pocket expenditure. In programming languages, I am proficient in R (tidyverse and rstan) but can also work with Python (pandas, numpy and matplotlib).
  
